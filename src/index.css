@@ -1,0 +1,136 @@
+
+/* Remove default browser spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  padding: 35px 15px;
+  background-color: #1e293b;
+  color: white;
+}
+
+.header h1 {
+  margin-bottom: 10px;
+  font-size: 32px;
+}
+
+.header p {
+  color: #cbd5e1;
+}
+
+/* Profiles Container */
+.profiles-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* Profile Card */
+.profile-card {
+  background-color: white;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-7px);
+}
+
+/* Profile Image */
+.profile-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+/* Profile Name */
+.profile-name {
+  font-size: 23px;
+  margin-bottom: 8px;
+}
+
+.profile-card h3 {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+/* Bio */
+.profile-card p {
+  color: #64748b;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+/* Skills List */
+.skills-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 15px 0;
+}
+
+.skills-list li {
+  background-color: #dbeafe;
+  color: #1d4ed8;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+/* Contact Button */
+.contact-button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background-color 0.3s;
+}
+
+.contact-button:hover {
+  background-color: #1e40af;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 25px;
+  color: #475569;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .profiles-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .profiles-container {
+    grid-template-columns: 1fr;
+  }
+}
